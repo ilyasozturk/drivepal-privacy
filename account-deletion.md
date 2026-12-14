@@ -1,4 +1,4 @@
-# Drive Pal hesabını silme (Play "hesap silme" web bağlantısı için sayfa metni, taslak)
+# Drive Pal hesabını silme 
 
 Drive Pal hesabını ve hesabına bağlı verileri istediğin zaman silebilirsin.
 
