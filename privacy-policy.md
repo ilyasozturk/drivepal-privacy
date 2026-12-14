@@ -59,7 +59,7 @@ Veriler uygulama özelliklerini sunmak, hesabını yönetmek, senin gönderdiği
 - Hesabını Profil > Hesabı sil bölümünden silebilirsin. Uygulamaya erişemiyorsan **[iletişim e-postası]** adresine hesap silme talebi gönderebilirsin. Hesap ve hesabına bağlı araç profili, odalar/üyelikler, canlı konum ve sorun bildirimleri silinir. Önceden gönderilmiş tanılama verileri, tanılama koduyla ilişkilendirilmiş olabilir ve kendi saklama süresi içinde hizmetten silinir.
 - Topluluk içerikleri ve kimliksiz/hesaptan geri döndürülemeyen anahtarla tutulan toplu özetler, diğer kullanıcılara hizmet vermeye devam etmeleri için hesap silme işleminden sonra kalabilir.
 
-Hesap silme ayrıntıları: **[hesap silme sayfası bağlantısı]**.
+Hesap silme ayrıntıları: https://github.com/ilyasozturk/drivepal-privacy/blob/main/account-deletion.md
 
 ## Çocuklar
 
