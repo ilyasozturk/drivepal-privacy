@@ -1,6 +1,6 @@
 # Drive Pal Gizlilik Politikası
 
-**Son güncelleme: 14 Aralık 2026**  
+**Son güncelleme: 21 Aralık 2026**  
 **Uygulama: Drive Pal (Android), sürüm 0.1.10 ve sonraki sürümler**  
 **Geliştirici/veri sorumlusu: [Google Play'de görünen geliştirici veya şirket adı]**  
 **Gizlilik iletişim adresi: [iletişim e-postası]**
@@ -15,7 +15,7 @@ Yolculukların ham konum noktaları ve yolculuk geçmişi, yakıt/fiş kayıtlar
 
 ### Hesap ve uygulama özellikleri için Google Firebase
 
-Hesap oluşturduğunda e-posta adresin ve Firebase tarafından verilen hesap kimliği hesap işlemleri için kullanılır. Hesapla ilişkili araç profilin de saklanır. Uygulamanın çevrimiçi özelliklerini kullanman halinde aşağıdaki veriler Firebase altyapısında işlenebilir:
+Hesap oluşturduğunda e-posta adresin ve Firebase tarafından verilen hesap kimliği hesap işlemleri için kullanılır. Hesapla ilişkili araç profilin de saklanır. Girdiğin bakım kalemleri, bakım geçmişi (tarih, km, tutar), araç km'si ve MTV hatırlatma tercihin yeni bir telefonda geri yükleyebilmen için hesabında yedeklenir; yalnızca sen okuyabilirsin. Uygulamanın çevrimiçi özelliklerini kullanman halinde aşağıdaki veriler Firebase altyapısında işlenebilir:
 
 - **Yolculuk paylaşımı açıksa:** ham rota noktaları yerine yolculuğun geçtiği harita hücreleri ile mesafe ve yakıt gibi özetler paylaşılır. Başlangıç ve bitiş çevresi özetlerden çıkarılır. Katalog araç modeli bilgisi, yalnızca ilgili paylaşım seçeneğini açtıysan eklenir.
 - **Topluluk özellikleri:** model sayfalarına gönderdiğin arıza kayıtları, sorular, yanıtlar, oylar ve şikâyetler. Bunlar hesabından türetilen, doğrudan hesap kimliğini göstermeyen bir anahtarla saklanabilir.
@@ -24,7 +24,7 @@ Hesap oluşturduğunda e-posta adresin ve Firebase tarafından verilen hesap kim
 
 ### Harita, yer arama ve rota hizmetleri
 
-Harita görüntülemek için OpenFreeMap hizmetinden harita kareleri indirilir. Yer araması yaptığında arama metni ve sonuçları yakınlığa göre sıralamak için yaklaşık konum Geoapify hizmetine gönderilir. Rota istediğinde başlangıç ve hedef koordinatları (hareket halindeysen yön bilgisiyle birlikte) yapılandırılmış OSRM uyumlu rota hizmetine gönderilir. Bu hizmetler isteği işlerken IP adresini ve istek bilgilerini kendi gizlilik politikalarına göre işleyebilir ve günlüklerinde saklayabilir. Uygulama bu isteklerin arama metnini veya koordinatlarını tanılama raporlarına eklemez.
+Harita görüntülemek için OpenFreeMap hizmetinden harita kareleri indirilir. Yer araması yaptığında arama metni ve sonuçları yakınlığa göre sıralamak için yaklaşık konum Geoapify hizmetine gönderilir. Rota istediğinde başlangıç ve hedef koordinatları (hareket halindeysen yön bilgisiyle birlikte) yapılandırılmış OSRM uyumlu rota hizmetine gönderilir. "Ücretli yollardan kaçın" seçeneğini açarsan başlangıç ve hedef koordinatları bunun yerine Geoapify rota hizmetine gönderilir. Bu hizmetler isteği işlerken IP adresini ve istek bilgilerini kendi gizlilik politikalarına göre işleyebilir ve günlüklerinde saklayabilir. Uygulama bu isteklerin arama metnini veya koordinatlarını tanılama raporlarına eklemez.
 
 - [Geoapify Gizlilik Politikası](https://www.geoapify.com/privacy-policy/)
 - [OSRM hakkında](https://map.project-osrm.org/about.html)
