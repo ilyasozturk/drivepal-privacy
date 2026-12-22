@@ -1,9 +1,9 @@
 # Drive Pal Gizlilik Politikası
 
-**Son güncelleme: 21 Aralık 2026**  
+**Son güncelleme: 22 Aralık 2026**  
 **Uygulama: Drive Pal (Android), sürüm 0.1.10 ve sonraki sürümler**  
-**Geliştirici/veri sorumlusu: [Google Play'de görünen geliştirici veya şirket adı]**  
-**Gizlilik iletişim adresi: [iletişim e-postası]**
+**Geliştirici/veri sorumlusu: Google Play'de Drive Pal'in geliştiricisi olarak görünen kişi**  
+**Gizlilik iletişim adresi: ilyass.oztrk@gmail.com**
 
 Bu politika, Drive Pal Android uygulamasının hangi verileri kullandığını, bunların nerede işlendiğini ve nasıl silinebileceğini açıklar. Uygulamayı kullanarak oluşturduğun veriler, seçtiğin özelliklere göre telefonda veya aşağıda belirtilen hizmetlerde işlenebilir.
 
@@ -20,6 +20,7 @@ Hesap oluşturduğunda e-posta adresin ve Firebase tarafından verilen hesap kim
 - **Yolculuk paylaşımı açıksa:** ham rota noktaları yerine yolculuğun geçtiği harita hücreleri ile mesafe ve yakıt gibi özetler paylaşılır. Başlangıç ve bitiş çevresi özetlerden çıkarılır. Katalog araç modeli bilgisi, yalnızca ilgili paylaşım seçeneğini açtıysan eklenir.
 - **Topluluk özellikleri:** model sayfalarına gönderdiğin arıza kayıtları, sorular, yanıtlar, oylar ve şikâyetler. Bunlar hesabından türetilen, doğrudan hesap kimliğini göstermeyen bir anahtarla saklanabilir.
 - **Oda ve canlı konum paylaşımı:** oda oluşturur veya katılırsan oda adı, takma ad ve oda kodu işlenir. Canlı paylaşımı ayrıca açtığında, paylaşım süresince yaklaşıklaştırılmış son konumun oda üyelerine gösterilir. Konum geçmişi tutulmaz; paylaşımı durdurduğunda veya odadan çıktığında canlı konum silinir. Oda hedefi, oda sahibinin seçimine göre odada tutulur ve kaldırılınca silinir.
+- **Şarkı armağanı:** bir Spotify veya YouTube bağlantısını Drive Pal'e paylaşıp odaya gönderirsen bağlantı ve gönderim zamanı oda üyelerine gösterilir. Her üye için yalnızca son armağan tutulur, geçmiş yoktur; odadan çıktığında veya oda silindiğinde kaldırılır. Şarkının adını göstermek için bağlantı, ait olduğu servise (YouTube veya Spotify) sorulur. Dinlediğin müzik okunmaz.
 - **Sorun bildirimi:** Profil > Sorun bildir formunu gönderirsen konu, yazdığın mesaj, uygulama sürümü, cihaz modeli, Android sürümü, gönderim zamanı ve hesap kimliğin gönderilir. Tanılama özelliğini açtıysan tanılama kodu da eklenebilir. E-posta adresi yalnızca formdaki “Bana e-postayla dönebilirsiniz” seçeneğini işaretlersen eklenir. Konum, rota veya yolculuk kayıtları forma eklenmez. Gönderilen bildirim uygulama içinden okunamaz; hesabını sildiğinde bildirimlerin de silinir.
 
 ### Harita, yer arama ve rota hizmetleri
@@ -56,7 +57,7 @@ Veriler uygulama özelliklerini sunmak, hesabını yönetmek, senin gönderdiği
 - Canlı konum paylaşımı sona erdiğinde canlı konum silinir.
 - Sorun bildirimleri hesabın silindiğinde kaldırılır.
 - Tanılama verisi için Crashlytics saklama süresi 90 gün, Analytics saklama süresi 2 ay olarak yapılandırılmıştır; hizmet tarafındaki silme ve saklama, ilgili Google/Firebase kurallarına da tabidir.
-- Hesabını Profil > Hesabı sil bölümünden silebilirsin. Uygulamaya erişemiyorsan **[iletişim e-postası]** adresine hesap silme talebi gönderebilirsin. Hesap ve hesabına bağlı araç profili, odalar/üyelikler, canlı konum ve sorun bildirimleri silinir. Önceden gönderilmiş tanılama verileri, tanılama koduyla ilişkilendirilmiş olabilir ve kendi saklama süresi içinde hizmetten silinir.
+- Hesabını Profil > Hesabı sil bölümünden silebilirsin. Uygulamaya erişemiyorsan ilyass.oztrk@gmail.com adresine hesap silme talebi gönderebilirsin. Hesap ve hesabına bağlı araç profili, odalar/üyelikler, canlı konum ve sorun bildirimleri silinir. Önceden gönderilmiş tanılama verileri, tanılama koduyla ilişkilendirilmiş olabilir ve kendi saklama süresi içinde hizmetten silinir.
 - Topluluk içerikleri ve kimliksiz/hesaptan geri döndürülemeyen anahtarla tutulan toplu özetler, diğer kullanıcılara hizmet vermeye devam etmeleri için hesap silme işleminden sonra kalabilir.
 
 Hesap silme ayrıntıları: https://github.com/ilyasozturk/drivepal-privacy/blob/main/account-deletion.md
@@ -71,4 +72,4 @@ Uygulamanın veri kullanımı veya ilgili mevzuat değişirse bu politika günce
 
 ## İletişim
 
-Gizlilik veya kişisel verilerinle ilgili soruların için: **[Google Play'de görünen geliştirici/şirket adı]**, **[iletişim e-postası]**.
+Gizlilik veya kişisel verilerinle ilgili soruların için: ilyass.oztrk@gmail.com.

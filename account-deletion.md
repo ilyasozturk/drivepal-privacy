@@ -13,14 +13,16 @@ Silme bitince giriş ekranına dönersin. Silme geri alınamaz.
 
 ## Uygulamaya erişemiyorsan
 Hesabının e-posta adresinden ilyass.oztrk@gmail.com adresine "Hesap silme" konulu bir e-posta gönder. İsteğin
-1 gun içinde işlenir.
+1 gün içinde işlenir.
 
 ## Silinenler
 - Hesabın (e-posta adresin ve giriş bilgilerin).
 - Araç profilin.
+- Bakım kalemlerin, bakım geçmişin ve MTV hatırlatma tercihin (hesabında yedeklenen kopya).
 - Paylaştığın model ve dönem özetlerinin listesi.
 - Sahibi olduğun oda (üyeleri ve davet koduyla) ve başkasının odasındaki üyeliğin.
 - Odadaki canlı konumun.
+- Odaya armağan ettiğin şarkının bağlantısı.
 - "Sorun bildir" ile gönderdiğin bildirimler (metin, varsa e-posta adresin ve tanılama kodu dahil).
 - Hata raporları ve kullanım verisi paylaşımı kapanır: telefonda bekleyen raporlar ve tanılama kodu silinir.
   Önceden gönderilmiş raporlar yalnızca rastgele tanılama koduyla gelir (kodu hesabınla eşleştiren bildirimler
